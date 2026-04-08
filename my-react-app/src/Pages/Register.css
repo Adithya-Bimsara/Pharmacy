@@ -1,0 +1,75 @@
+.signup-container {
+  min-height: 100vh;
+  padding: 40px 20px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7f8;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 400px; 
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.signup-card h2 {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: #059669; 
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: #047857;
+}
+
+/* Bootstrap override to match your login input look */
+.form-control:focus {
+    border-color: #059669;
+    box-shadow: 0 0 0 0.25rem rgba(5, 150, 105, 0.25);
+}
+/* Password Strength Styles */
+.strength-meter {
+    font-size: 12px;
+    margin-top: 5px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.weak {
+    color: #dc3545; /* Red */
+    background: rgba(220, 53, 69, 0.1);
+}
+
+.medium {
+    color: #ffc107; /* Yellow/Orange */
+    background: rgba(255, 193, 7, 0.1);
+}
+
+.strong {
+    color: #059669; /* Green */
+    background: rgba(5, 150, 105, 0.1);
+}

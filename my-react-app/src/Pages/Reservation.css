@@ -1,0 +1,324 @@
+/* Container & Layout */
+.res-container { 
+  max-width: 1250px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.res-header { 
+  margin-bottom: 32px;
+}
+
+.res-header h2 { 
+  margin: 0;
+  font-size: 1.75rem;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.res-header p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Table Design */
+.res-table-wrapper {
+  overflow-x: auto;
+}
+
+.res-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.res-table th {
+  padding: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  border-bottom: 2px solid #f8fafc;
+  text-align: left;
+}
+
+.res-table td { 
+  padding: 20px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: middle;
+  font-size: 0.95rem;
+}
+
+/* Hover effect for rows */
+.res-table tbody tr:hover {
+  background-color: #fafbfd;
+}
+
+/* Status Pills - Modernized */
+.status-pill {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.status-pill.pending { 
+  background: #fff7ed; 
+  color: #ea580c; 
+  border: 1px solid #ffedd5;
+}
+
+.status-pill.confirmed { 
+  background: #f0fdf4; 
+  color: #16a34a; 
+  border: 1px solid #dcfce7;
+}
+
+.status-pill.denied { 
+  background: #fff1f2; 
+  color: #e11d48; 
+  border: 1px solid #ffe4e6;
+}
+
+/* Action Buttons */
+.action-btns { 
+  display: flex; 
+  gap: 10px; 
+}
+
+.confirm-btn, .deny-btn {
+  padding: 8px 16px;
+  border: 1px solid;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+/* Green Confirm Button */
+.confirm-btn { 
+  background-color: #f0fdf4;
+  color: #16a34a;
+  border-color: #dcfce7;
+}
+
+.confirm-btn:hover { 
+  background-color: #16a34a;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.2);
+}
+
+
+.deny-btn { 
+  background-color: #fffbeb;
+  color: #d97706;
+  border-color: #fef3c7;
+}
+
+.deny-btn:hover { 
+  background-color: #d97706;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+}
+
+.confirm-btn:active, .deny-btn:active {
+  transform: translateY(0);
+}
+
+.match-item {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.match-item:hover {
+  background: #f8fafc;
+}
+
+/* Active selected item */
+.match-item.active {
+  border: 2px solid #007bff;
+}
+
+/* Correct match */
+.match-item.match {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #166534;
+}
+
+/* Wrong match */
+.match-item.mismatch {
+  background: #fff1f2;
+  border-color: #fecdd3;
+  color: #991b1b;
+}
+
+/* Selected medicine info text */
+.selected-match-text {
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+
+.selected-match-text.match {
+  color: #16a34a;
+}
+
+.selected-match-text.mismatch {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Inventory table highlight for recommended medicine */
+.inventory-match-row {
+  background-color: #e8f5e9;
+}
+
+/* Inventory selected row */
+.inventory-selected-row {
+  background-color: #e3f2fd;
+}
+
+/* Small warning icon */
+.match-warning {
+  margin-left: 6px;
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* Check icon */
+.match-check {
+  margin-left: 6px;
+  color: #16a34a;
+  font-weight: bold;
+}
+
+
+
+
+/* Update your existing .modal-overlay to be a true dark overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Semi-transparent dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background: #ffffff !important;
+  border-radius: 100px;
+  padding: 24px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px; 
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-content h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #0f172a;
+}
+
+.modal-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  border-top: 1px solid #f1f5f9;
+}
+
+.modal-content li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.text-danger {
+  color: #e11d48;
+  font-weight: 500;
+}
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+
+
+
+
+
+.close-btn { 
+    padding: 10px 20px;
+    border: 1px solid #8aa9d2;
+    border-radius: 6px;
+    background: #a9b4be;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.close-btn:hover { background: #e2a391; }
+.prescription-thumb {
+    width: 60px;      
+    height: 60px;     
+    object-fit: cover; 
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.prescription-thumb:hover {
+    transform: scale(1.2); 
+    
+}
+.res-search-input {
+    padding: 8px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: white !important;
+    color: black !important;
+    outline: none;
+}
+
+.res-search-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}

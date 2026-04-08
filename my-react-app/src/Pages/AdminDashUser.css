@@ -1,0 +1,101 @@
+/* Container & Layout */
+.table-wrapper.wide-view {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.table-header {
+  margin-bottom: 32px;
+}
+
+.title-group h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.user-count {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Table Design */
+.minimal-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.minimal-table th {
+  padding: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  border-bottom: 2px solid #f8fafc;
+  text-align: left;
+}
+
+.minimal-table td {
+  padding: 20px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: middle;
+}
+
+/* Data Styling */
+.font-medium {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.text-secondary {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.text-phone {
+  color: #4f46e5;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* The Modern Delete Button */
+.delete-btn {
+  background-color: #fff1f2;
+  color: #e11d48;
+  border: 1px solid #ffe4e6;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #e11d48;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.2);
+}
+
+.delete-btn:active {
+  transform: translateY(0);
+}
+
+/* Hover row effect */
+.minimal-table tbody tr:hover {
+  background-color: #fafbfd;
+}
